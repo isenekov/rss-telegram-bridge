@@ -491,6 +491,7 @@
     "25afcc55004fb27e",
     "25ef20a6ca30f4ad",
     "260acdf72092b4e1",
+    "261021f9dc5d23f8",
     "2621dc920a1ee1dd",
     "2621fda6c0d796eb",
     "26255d8c3a70c65c",
@@ -3628,6 +3629,7 @@
     "title:eurogamer:e5de2de730eac0a6de37c9ff",
     "title:eurogamer:e64f70b791899db627ad8364",
     "title:eurogamer:e69edded41f12834c35ff1c3",
+    "title:eurogamer:e80f897d10bde8c094bd74b1",
     "title:eurogamer:e81dfb519aa4abd90d07bc4e",
     "title:eurogamer:e87c2fb9bd1134bdcee1f7c3",
     "title:eurogamer:e886e929428928999c88fcf1",
@@ -7402,6 +7404,7 @@
     "url:4c7901fc41b421c3f8bd0659",
     "url:4c8c1568f13131ccf4736cac",
     "url:4c9e6d19b2e6da3a36927df9",
+    "url:4caa73ee413cc91a9531e659",
     "url:4cbb4bc36858505842e13df2",
     "url:4cc4b71d3e51364fa34c03a2",
     "url:4cdf60c96469afdb45d31814",
@@ -9670,5 +9673,5 @@
     "url:ffb7b06ea1a2328fa96adfd9"
   ],
   "state_version": 2,
-  "updated": "2026-12-03T14:05:39.468295+00:00"
+  "updated": "2026-12-03T14:15:54.704791+00:00"
 }
