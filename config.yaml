@@ -12,13 +12,13 @@ feeds:
     enabled: true
 
   - name: "Видео IGN"
-    url: "https://www.ign.com/rss/v2/videos/feed"
+    url: "https://feeds.feedburner.com/ign/videos"
     source: "IGN"
     category: "VIDEO"
     enabled: true
 
   - name: "Статьи IGN"
-    url: "https://www.ign.com/rss/v2/articles/feed"
+    url: "https://feeds.feedburner.com/ign/all"
     source: "IGN"
     category: "ARTICLE"
     enabled: true
