@@ -6,7 +6,7 @@ feeds:
     enabled: true
 
   - name: "Обзоры IGN"
-    url: "https://feeds.feedburner.com/ign/reviews"
+    url: "http://feeds.feedburner.com/ign/reviews"
     source: "IGN"
     category: "REVIEW"
     enabled: true
